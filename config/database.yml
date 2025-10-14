@@ -27,6 +27,10 @@ production:
   primary:
     <<: *default
     database: storage/production.sqlite3
+    database: mysite_jn3w
+    username: mysite_jn3w_user
+    password: <%= ENV['MYSITE_DATABASE_PASSWORD'] %>
+    url: <%= ENV['DATABASE_URL'] %>
   cache:
     <<: *default
     database: storage/production_cache.sqlite3
